@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Insanity Plea Case Exploration</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    h2 { color: #333; }
+    .tab { cursor: pointer; padding: 10px 20px; background-color: #ddd; display: inline-block; margin-right: 5px; border-radius: 5px; }
+    .tab:hover { background-color: #ccc; }
+    .tabcontent { display: none; padding: 15px; border: 1px solid #ccc; margin-top: 10px; border-radius: 5px; }
+    .toggle-btn { margin: 5px 0; padding: 5px 10px; }
+    .toggle-content { display: none; margin-left: 15px; padding: 5px; background-color: #f9f9f9; border-left: 3px solid #aaa; }
+  </style>
+</head>
+<body>
+
+<h1>Insanity Plea Case Exploration</h1>
+<p>Explore how legal insanity differs from clinical mental illness across several landmark cases. Click on each case tab below.</p>
+
+<!-- Tabs -->
+<div>
+  <div class="tab" onclick="showTab('hinckley')">John Hinckley Jr.</div>
+  <div class="tab" onclick="showTab('yates')">Andrea Yates</div>
+  <div class="tab" onclick="showTab('bobbitt')">Lorena Bobbitt</div>
+  <div class="tab" onclick="showTab('steinberg')">Steven Steinberg</div>
+</div>
+
+<!-- Case 1 -->
+<div id="hinckley" class="tabcontent">
+  <h2>John Hinckley Jr. (1982)</h2>
+  <p><strong>Legal Standard:</strong> MPC test – unable to understand wrongfulness or conform conduct to law.</p>
+  <p><strong>Finding:</strong> Not Guilty by Reason of Insanity (NGRI)</p>
+  <button class="toggle-btn" onclick="toggleContent('hinckleyLegal')">Legal Perspective</button>
+  <div id="hinckleyLegal" class="toggle-content">
+    Cognitive and volitional capacity: Did Hinckley know right from wrong? Could he control himself?
+  </div>
+  <button class="toggle-btn" onclick="toggleContent('hinckleyMedical')">Medical Perspective</button>
+  <div id="hinckleyMedical" class="toggle-content">
+    Diagnosed with schizophrenia and a delusional obsession with Jodie Foster.
+  </div>
+  <button class="toggle-btn" onclick="toggleContent('hinckleyImpact')">Impact</button>
+  <div id="hinckleyImpact" class="toggle-content">
+    <!-- Add your impact text here -->
+    Led Congress to tighten laws regarding the insanity plea; shifted back toward the M’Naghten rule.
+  </div>
+</div>
+
+<!-- Case 2 -->
+<div id="yates" class="tabcontent">
+  <h2>Andrea Yates (2001)</h2>
+  <p><strong>Legal Standard:</strong> Texas rule—defendant must not know act was wrong.</p>
+  <p><strong>Finding:</strong> Initially convicted; later found NGRI.</p>
+  <button class="toggle-btn" onclick="toggleContent('yatesLegal')">Legal Perspective</button>
+  <div id="yatesLegal" class="toggle-content">
+    Legal question of “wrongfulness” conflicted with psychiatric understanding of delusion.
+  </div>
+  <button class="toggle-btn" onclick="toggleContent('yatesMedical')">Medical Perspective</button>
+  <div id="yatesMedical" class="toggle-content">
+    Recurrent psychosis and delusions that Satan possessed her; believed killing her children would save them.
+  </div>
+  <button class="toggle-btn" onclick="toggleContent('yatesImpact')">Impact</button>
+  <div id="yatesImpact" class="toggle-content">
+    <!-- Add your impact text here -->
+    Highlighted the limitations of the “knowledge of wrongfulness” standard when delusions alter moral reasoning.
+  </div>
+</div>
+
+<!-- Case 3 -->
+<div id="bobbitt" class="tabcontent">
+  <h2>Lorena Bobbitt (1994)</h2>
+  <p><strong>Legal Standard:</strong> Virginia’s test included a volitional prong: “irresistible impulse.”</p>
+  <p><strong>Finding:</strong> NGRI</p>
+  <button class="toggle-btn" onclick="toggleContent('bobbittLegal')">Legal Perspective</button>
+  <div id="bobbittLegal" class="toggle-content">
+    Question of whether reaction was an uncontrollable impulse or a choice not resisted.
+  </div>
+  <button class="toggle-btn" onclick="toggleContent('bobbittMedical')">Medical Perspective</button>
+  <div id="bobbittMedical" class="toggle-content">
+    Diagnosed with PTSD and depression due to domestic abuse; acted in a dissociative psychotic state.
+  </div>
+  <button class="toggle-btn" onclick="toggleContent('bobbittImpact')">Impact</button>
+  <div id="bobbittImpact" class="toggle-content">
+    <!-- Add your impact text here -->
+    Expanded legal consideration of trauma-based defenses; blurred clinical/legal distinctions.
+  </div>
+</div>
+
+<!-- Case 4 -->
+<div id="steinberg" class="tabcontent">
+  <h2>Steven Steinberg (1982)</h2>
+  <p><strong>Legal Standard:</strong> Claimed temporary insanity due to dissociation.</p>
+  <p><strong>Finding:</strong> NGRI (temporary insanity)</p>
+  <button class="toggle-btn" onclick="toggleContent('steinbergLegal')">Legal Perspective</button>
+  <div id="steinbergLegal" class="toggle-content">
+    Examined conscious intent vs. automatism; relied on retrospective psychiatric explanation.
+  </div>
+  <button class="toggle-btn" onclick="toggleContent('steinbergMedical')">Medical Perspective</button>
+  <div id="steinbergMedical" class="toggle-content">
+    Defense psychiatrist testified marital stress caused a dissociative “snap.”
+  </div>
+  <button class="toggle-btn" onclick="toggleContent('steinbergImpact')">Impact</button>
+  <div id="steinbergImpact" class="toggle-content">
+    <!-- Add your impact text here -->
+    Showed how psychiatric narratives can be exploited in court, affecting justice and public perception.
+  </div>
+</div>
+
+<script>
+function showTab(caseId) {
+  let tabs = document.getElementsByClassName('tabcontent');
+  for (let t of tabs) { t.style.display = 'none'; }
+  document.getElementById(caseId).style.display = 'block';
+}
+
+function toggleContent(id) {
+  let x = document.getElementById(id);
+  x.style.display = x.style.display === 'none' ? 'block' : 'none';
+}
+
+// Show the first tab by default
+showTab('hinckley');
+</script>
+
+</body>
+</html>
